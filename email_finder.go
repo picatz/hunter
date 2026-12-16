@@ -27,6 +27,10 @@ type EmailFinderResult struct {
 			LastSeenOn  string `json:"last_seen_on"`
 			StillOnPage bool   `json:"still_on_page"`
 		} `json:"sources"`
+		Verification struct {
+			Date   string `json:"date"`
+			Status string `json:"status"`
+		} `json:"verification"`
 	} `json:"data"`
 	Meta struct {
 		Params struct {
